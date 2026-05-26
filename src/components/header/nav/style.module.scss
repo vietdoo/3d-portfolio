@@ -6,6 +6,22 @@
     display: flex;
     gap: 50px;
     margin-bottom: 12px; // prev 80px
+    isolation: isolate;
+
+    &:before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: -1;
+      background: radial-gradient(
+        400px 400px at var(--spot-x, 50%) var(--spot-y, 50%),
+        rgba(255, 255, 255, 0.08),
+        rgba(255, 255, 255, 0.02) 40%,
+        rgba(0, 0, 0, 0) 60%
+      );
+      transition: background 120ms ease-out;
+    }
   }
 
   .container {

@@ -32,6 +32,17 @@ import {
   SiTypescript,
   SiVercel,
   SiVisualstudiocode,
+  SiPython,
+  SiApachespark,
+  SiApachehadoop,
+  SiApachekafka,
+  SiKubernetes,
+  SiSpring,
+  SiDotnet,
+  SiMicrosoftazure,
+  SiGooglecloud,
+  SiRedis,
+  SiElasticsearch,
 } from "react-icons/si";
 import { VscCode } from "react-icons/vsc";
 
@@ -43,26 +54,26 @@ import { TbTerminal2 } from "react-icons/tb";
 const CONTACT_LINKS = [
   {
     name: "Email",
-    content: "naresh.khatri2345@gmail",
-    href: "mailto:naresh.khatri2345@gmail.com",
+    content: "[email protected]",
+    href: "mailto:[email protected]",
     icon: <FaEnvelope height={"50px"} />,
   },
   {
     name: "Phone",
-    content: "1234567890",
-    href: "tel:1234567890",
+    content: "0862929923",
+    href: "tel:0862929923",
     icon: <FaPhone height={"50px"} />,
   },
   {
     name: "LinkedIn",
-    href: "https://www.linkedin.com/in/naresh-khatri/",
-    content: "/naresh-khatri",
+    href: "https://linkedin.com/in/vietdoo/",
+    content: "linkedin.com/in/vietdoo",
     icon: <FaLinkedin height={"50px"} />,
   },
   {
     name: "GitHub",
-    href: "https://github.com/Naresh-Khatri",
-    content: "/naresh-khatri",
+    href: "https://github.com/vietdoo",
+    content: "github.com/vietdoo",
     icon: <FaGithub height={"50px"} />,
   },
 ];
@@ -225,6 +236,72 @@ const TOOLS = [
     icon: <FaAws size={"50px"} color="#3f51b5" />,
     color: "#000000",
   },
+  {
+    name: "Python",
+    content: "Python for Data Engineering and Backend",
+    icon: <SiPython size={"50px"} color="#3776AB" />,
+    color: "#3776AB",
+  },
+  {
+    name: "Apache Spark",
+    content: "Big Data processing engine",
+    icon: <SiApachespark size={"50px"} color="#E25A1C" />,
+    color: "#E25A1C",
+  },
+  {
+    name: "Hadoop",
+    content: "Distributed storage and processing",
+    icon: <SiApachehadoop size={"50px"} color="#66CCFF" />,
+    color: "#66CCFF",
+  },
+  {
+    name: "Kafka",
+    content: "Distributed streaming platform",
+    icon: <SiApachekafka size={"50px"} color="#fff" />,
+    color: "#000000",
+  },
+  {
+    name: "Kubernetes",
+    content: "Container orchestration",
+    icon: <SiKubernetes size={"50px"} color="#326CE5" />,
+    color: "#326CE5",
+  },
+  {
+    name: "Spring Boot",
+    content: "Java framework for microservices",
+    icon: <SiSpring size={"50px"} color="#6DB33F" />,
+    color: "#6DB33F",
+  },
+  {
+    name: ".NET Core",
+    content: "Cross-platform framework",
+    icon: <SiDotnet size={"50px"} color="#512BD4" />,
+    color: "#512BD4",
+  },
+  {
+    name: "Azure",
+    content: "Microsoft cloud platform",
+    icon: <SiMicrosoftazure size={"50px"} color="#0078D4" />,
+    color: "#0078D4",
+  },
+  {
+    name: "Google Cloud",
+    content: "GCP for Big Data",
+    icon: <SiGooglecloud size={"50px"} color="#4285F4" />,
+    color: "#4285F4",
+  },
+  {
+    name: "Redis",
+    content: "In-memory data store",
+    icon: <SiRedis size={"50px"} color="#DC382D" />,
+    color: "#DC382D",
+  },
+  {
+    name: "Elasticsearch",
+    content: "Search and analytics engine",
+    icon: <SiElasticsearch size={"50px"} color="#005571" />,
+    color: "#005571",
+  },
 ];
 
 function Page() {
@@ -251,9 +328,9 @@ function Page() {
                 />
               </div>
               <div className="flex flex-col gap-3 lg:items-center ml-10 md:ml-20 lg:ml-0">
-                <p className="text-center text-xl">Naresh Khatri</p>
+                <p className="text-center text-xl">Do Quoc Viet</p>
                 <div className="text-xs bg-zinc-700 w-fit px-3 py-1 rounded-full">
-                  Web Developer
+                  Software Engineer · Data Engineer
                 </div>
               </div>
             </div>
@@ -287,16 +364,21 @@ function Page() {
           >
             <h1 className="text-3xl mb-10 lg:md-20">About me</h1>
             <p className="mb-10 text-roboto">
-              Hey there! I&apos;m Naresh, a Fullstack developer passionate about
-              creating meaningful digital experiences. With great in Web
-              development, I thrive on turning ideas into reality through coding
-              and design. My journey began with a fascination for technology and
-              a drive to make a positive impact.
+              I&apos;m Do Quoc Viet, a 21-year-old Software Engineer and Data Engineer from Ho Chi Minh City, Vietnam.
+              I specialize in building scalable backend systems and data solutions that drive meaningful impact.
+              With 4 years of programming experience, I&apos;ve evolved from competitive programming to focusing on
+              Machine Learning and Big Data technologies.
             </p>
             <p className="mb-10">
-              When I&apos;m not coding, you can find me [Your
-              Interests/Hobbies], exploring new technologies, or sipping coffee
-              while brainstorming my next project.
+              Currently at VNPT Group, I&apos;m contributing to The Igate project — a transformative Vietnamese Government
+              initiative building the Public Administrative Procedure Resolution System using Spring Boot, .NET Core, and
+              microservices architecture. Previously, I built ETL pipelines processing data from 100+ sources at
+              Embery Digital Agency in Melbourne, Australia.
+            </p>
+            <p className="mb-10">
+              My technical expertise spans across Python, C/C++, Big Data frameworks (Hadoop, Spark, BigQuery),
+              cloud platforms (AWS, Azure, GCP), and DevOps tools (Docker, Kubernetes, Linux). I&apos;m passionate about
+              data engineering, ETL pipelines, data visualization, and creating robust backend systems that scale.
             </p>
             <h1 className="text-3xl mb-10 lg:md-20">Stuff I use</h1>
             <div className="mb-5">
